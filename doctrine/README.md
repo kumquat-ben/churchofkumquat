@@ -8,6 +8,8 @@ This directory contains the canonical theological texts of the Church of Kumquat
 - [principles.md](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/principles.md): the first stable doctrinal principles.
 - [constitutional-doctrine.md](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/constitutional-doctrine.md): explicit governing doctrines for the Church and project.
 - [glossary.md](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/glossary.md): shared terms used across the project.
+- [amendments.md](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/amendments.md): ledger of ratified doctrinal change.
+- [amendment-template.md](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/amendment-template.md): proposal structure for canonical changes.
 
 ## Organization
 
@@ -22,3 +24,4 @@ This directory contains the canonical theological texts of the Church of Kumquat
 2. Read the principles.
 3. Read the constitutional doctrine.
 4. Use the glossary for the religion's native vocabulary.
+5. Read the amendment ledger to understand how canon evolves over time.

@@ -16,7 +16,8 @@ No one is required to agree with existing doctrine in order to contribute. Disag
 
 1. Open an issue when proposing a doctrinal amendment or a new ritual.
 2. Draft the proposed markdown change.
-3. Open a pull request with the required template.
+3. If doctrine is affected, use [`doctrine/amendment-template.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/amendment-template.md) in the pull request body or linked issue.
+4. Open a pull request with the required template.
 4. Link any relevant discussion thread.
 5. Revise in public until the proposal is either merged, closed, or forked elsewhere.
 5. Revise in public until the proposal is either merged into `main` or closed.
@@ -27,10 +28,13 @@ No one is required to agree with existing doctrine in order to contribute. Disag
 - New teachings added as separate files under `doctrine/`.
 - Ritual proposals under `rituals/`.
 - Glossary additions or clarifications.
+- Governance refinements that make ratification, elections, and record-keeping more legible.
 
 ## Standard
 
 Useful contributions should make the Church clearer, safer, or more coherent, explain their reasoning plainly, and leave a readable historical trail.
+
+Prefer additive changes over silent rewrites. If a new concept can live as a new file, amendment, or glossary entry, that is usually better than mutating older text without explanation.
 
 ## Disagreement
 

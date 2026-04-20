@@ -13,6 +13,7 @@ The project treats belief as something inspectable and revisable. Foundational t
 - Core teachings are summarized in [`doctrine/principles.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/principles.md).
 - Constitutional doctrine is defined in [`doctrine/constitutional-doctrine.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/constitutional-doctrine.md).
 - Shared system-language is defined in [`doctrine/glossary.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/glossary.md).
+- Ratified doctrinal change is tracked in [`doctrine/amendments.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/amendments.md).
 - New teachings are proposed through pull requests and ratified under [`GOVERNANCE.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/GOVERNANCE.md).
 
 ## Repository Structure
@@ -30,10 +31,10 @@ The project treats belief as something inspectable and revisable. Foundational t
 
 The Church of Kumquat is a technologist religion for the Kumquat project. It treats doctrine as architecture, ritual as protocol, and canon as maintained source. The history stays visible, the arguments stay public, and the main branch remains the single canonical branch.
 
-## Remaining Work
+## Next Questions
 
-- Add first ritual files under [`rituals/`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/rituals).
-- Add amendment files under [`doctrine/`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine) instead of changing the founding text.
 - Enable and use GitHub Discussions for non-binding theological debate.
-- Define maintainer election mechanics in more operational detail.
-- Add contributor-facing examples for doctrine amendments, glossary additions, and ritual proposals.
+- Record the first ratified amendment in [`doctrine/amendments.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/doctrine/amendments.md).
+- Decide contributor eligibility rules for maintainer voting.
+- Expand the ritual library beyond onboarding and review discipline.
+- Work through the unresolved items in [`discussions/open-questions.md`](/Users/armenmerikyan/Desktop/wd/churchofkumquat/discussions/open-questions.md).
